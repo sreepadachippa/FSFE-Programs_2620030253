@@ -1,0 +1,30 @@
+<!--write a css program to explain variable creation-- OR 
+write an example css program to demonstrate about custom properties-->
+<html>
+    <head>
+        <title>CSS Variable</title>
+        <style>
+            .container {
+                --box-color: rgb(244, 187, 72); /*in css ,variable can be created using the syntax --variableName*/
+                --box-size: 120px;
+                --box-size1: 400px;
+            }
+
+
+            .box{
+                width: var(--box-size);
+                height: var(--box-size1);
+                background-color: var(--box-color);
+                text-align: center;
+                line-height: 120px;
+                font-weight: bold;
+            }
+        </style>
+    </head>
+    <body>
+        <h3>CSS Variable</h3>
+        <div class = "container"> 
+            <div class = "box">FSFE</div>
+        </div>
+    </body>
+</html>
